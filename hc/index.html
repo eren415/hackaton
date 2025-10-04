@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tekstil Atıkları - Sürdürülebilir Gelecek İçin Birlikte</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9fafb;
+        }
+
+        header {
+            background: linear-gradient(135deg, #27ae60 0%, #52c97f 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 2px 15px rgba(39, 174, 96, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #27ae60 0%, #52c97f 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInDown 1s;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+            animation: fadeInUp 1s;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .section {
+            margin-bottom: 5rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #27ae60;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 2.5rem 2rem;
+            border-radius: 15px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.3s;
+            border-top: 4px solid #27ae60;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(39, 174, 96, 0.2);
+        }
+
+        .stat-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: bold;
+            color: #27ae60;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .problem-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .problem-header {
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .problem-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .problem-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .problem-body {
+            padding: 2rem;
+        }
+
+        .problem-body p {
+            color: #555;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .problem-stat {
+            background: #fef5f5;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            border-left: 4px solid #e74c3c;
+        }
+
+        .problem-stat strong {
+            color: #e74c3c;
+        }
+
+        .solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .solution-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+            border-top: 4px solid #27ae60;
+        }
+
+        .solution-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(39, 174, 96, 0.2);
+        }
+
+        .solution-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .solution-card h3 {
+            color: #27ae60;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .solution-card p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .solution-benefits {
+            background: #f0f9f4;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .solution-benefits ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .solution-benefits li {
+            padding: 0.3rem 0;
+            color: #27ae60;
+            font-size: 0.9rem;
+        }
+
+        .solution-benefits li::before {
+            content: "✓ ";
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .info-banner {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin: 3rem 0;
+            box-shadow: 0 5px 20px rgba(52, 152, 219, 0.2);
+        }
+
+        .info-banner h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-banner p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, #27ae60, #52c97f);
+        }
+
+        .timeline-item {
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            width: 45%;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 55%;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: 55%;
+        }
+
+        .timeline-icon {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #27ae60, #52c97f);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+            z-index: 1;
+        }
+
+        .video-container {
+            margin: 3rem 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        .impact-calculator {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            margin: 3rem 0;
+        }
+
+        .calculator-input {
+            margin: 1.5rem 0;
+        }
+
+        .calculator-input label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .calculator-input input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .calculator-input input:focus {
+            outline: none;
+            border-color: #27ae60;
+        }
+
+        .calculator-result {
+            background: linear-gradient(135deg, #27ae60, #52c97f);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .calculator-result h4 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .calculator-result p {
+            font-size: 1.1rem;
+        }
+
+        .bio-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .bio-content {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .bio-image {
+            text-align: center;
+        }
+
+        .bio-avatar {
+            width: 200px;
+            height: 200px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            margin: 0 auto;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .bio-text h2 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .bio-text p {
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .bio-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .bio-highlight {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 1.5rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .bio-highlight h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
+
+        .bio-highlight p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #27ae60 0%, #52c97f 100%);
+            color: white;
+            padding: 4rem 3rem;
+            border-radius: 20px;
+            text-align: center;
+            margin-top: 4rem;
+            box-shadow: 0 5px 25px rgba(39, 174, 96, 0.2);
+        }
+
+        .cta-section h2 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background: white;
+            color: #27ae60;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #27ae60;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .footer-section h4 {
+            color: #27ae60;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-section p {
+            color: #bdc3c7;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #34495e;
+            color: #bdc3c7;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-content {
+                width: calc(100% - 80px);
+                margin-left: 80px !important;
+            }
+
+            .timeline-icon {
+                left: 30px;
+            }
+
+            .video-container iframe {
+                height: 300px;
+            }
+
+            .bio-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .bio-avatar {
+                width: 150px;
+                height: 150px;
+                font-size: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <span>♻️</span>
+                <span>Tekstil Geri Dönüşüm</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#anasayfa">Ana Sayfa</a></li>
+                <li><a href="#istatistikler">İstatistikler</a></li>
+                <li><a href="#zararlar">Zararlar</a></li>
+                <li><a href="#cozumler">Çözümler</a></li>
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="anasayfa">
+        <div class="hero-content">
+            <h1>Tekstil Atıkları ve Sürdürülebilir Gelecek</h1>
+            <p>Her yıl 92 milyon ton tekstil atığı üretiliyor. Geleceğimiz için bu soruna birlikte çözüm bulmalıyız.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="section" id="istatistikler">
+            <h2 class="section-title">Küresel Tekstil Atıkları İstatistikleri</h2>
+            <p class="section-subtitle">Tekstil endüstrisinin çevresel etkisini gösteren çarpıcı rakamlar</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-number">92M</div>
+                    <div class="stat-label">Ton Yıllık Tekstil Atığı</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🗑️</div>
+                    <div class="stat-number">%85</div>
+                    <div class="stat-label">Çöpe Giden Tekstil Oranı</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⏰</div>
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Yıl Doğada Kalma Süresi</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">☁️</div>
+                    <div class="stat-number">%10</div>
+                    <div class="stat-label">Küresel Karbon Emisyonu</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">💧</div>
+                    <div class="stat-number">7.500L</div>
+                    <div class="stat-label">Bir Kot İçin Su Tüketimi</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌊</div>
+                    <div class="stat-number">500K</div>
+                    <div class="stat-label">Ton Yıllık Mikroplastik</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="info-banner">
+            <h3>📊 Şaşırtıcı Gerçek</h3>
+            <p>Bir kişi ortalama olarak yılda 60 parça yeni giysi satın alır ve bu giysileri sadece 7-8 kez giyer. Bu hızlı tüketim modeli, tekstil atıklarının ana nedenidir.</p>
+        </div>
+
+        <section class="section">
+            <h2 class="section-title">Tekstil Atıklarının Zaman Çizelgesi</h2>
+            <p class="section-subtitle">Bir kıyafetin üretimden çöpe gidiş süreci</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">🌱</div>
+                    <div class="timeline-content">
+                        <h3>Gün 1: Üretim</h3>
+                        <p>7.500 litre su ve büyük miktarda enerji kullanılarak bir kot üretilir. Pestisitler, kimyasal boyalar ve sentetik malzemeler devreye girer.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">🛍️</div>
+                    <div class="timeline-content">
+                        <h3>Hafta 1-2: Satın Alma</h3>
+                        <p>Tüketici yeni kıyafeti satın alır. Ortalama olarak bir kıyafet sadece 7-8 kez giyilecektir.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">👕</div>
+                    <div class="timeline-content">
+                        <h3>6 Ay - 1 Yıl: Kullanım</h3>
+                        <p>Kıyafet dolaptaki yerini alır. Her yıkamada 700.000 mikroplastik lif okyanusa karışır.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">🗑️</div>
+                    <div class="timeline-content">
+                        <h3>1-2 Yıl: Çöpe Atılma</h3>
+                        <p>Kıyafetin %85'i çöplüklere gönderilir. Sadece %1'i yeni kıyafete dönüştürülür.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">⏳</div>
+                    <div class="timeline-content">
+                        <h3>200+ Yıl: Doğada Kalma</h3>
+                        <p>Sentetik kumaşlar toprağa ve suya toksik kimyasallar sızdırarak yüzlerce yıl boyunca doğada kalır.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Etki Hesaplayıcı</h2>
+            <p class="section-subtitle">Kişisel tekstil tüketiminizin çevresel etkisini hesaplayın</p>
+            
+            <div class="impact-calculator">
+                <div class="calculator-input">
+                    <label for="clothes-count">Yılda kaç parça yeni kıyafet satın alıyorsunuz?</label>
+                    <input type="number" id="clothes-count" min="0" value="30" oninput="calculateImpact()">
+                </div>
+                
+                <div id="calculator-result" class="calculator-result" style="display: none;">
+                    <h4>Yıllık Çevresel Etkıniz:</h4>
+                    <p id="water-impact"></p>
+                    <p id="carbon-impact"></p>
+                    <p id="waste-impact"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Tekstil Atıkları Hakkında Daha Fazla Bilgi</h2>
+            <p class="section-subtitle">Konuyu derinlemesine anlatan eğitici içerikler</p>
+            
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/BiSYoeqb_VY" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="section" id="zararlar">
+            <h2 class="section-title">Tekstil Atıklarının Zararları</h2>
+            <p class="section-subtitle">Çevremize ve geleceğimize verdiği tahribatlar</p>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-header" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);">
+                        <div class="problem-icon">💧</div>
+                        <h3>Su Kirliliği ve Tüketimi</h3>
+                    </div>
+                    <div class="problem-body">
+                        <p>Tekstil endüstrisi, dünya genelindeki en büyük su kirleticilerinden biridir. Boyama ve kimyasal işlemler, su kaynaklarına ciddi zarar verir.</p>
+                        <div class="problem-stat">
+                            <strong>Etki:</strong> Tekstil boyama, dünya su kirliliğinin %20'sinden sorumludur. Her yıl 200 milyon ton atık su okyanuslara karışır.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-header" style="background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);">
+                        <div class="problem-icon">🌫️</div>
+                        <h3>Hava Kirliliği ve Karbon Emisyonu</h3>
+                    </div>
+                    <div class="problem-body">
+                        <p>Tekstil üretimi ve nakliyesi, atmosfere tonlarca sera gazı salınımına neden olur. Bu durum iklim krizini hızlandırır.</p>
+                        <div class="problem-stat">
+                            <strong>Etki:</strong> Tekstil sektörü, havacılık ve deniz taşımacılığının toplamından daha fazla CO2 üretir - yılda 1.2 milyar ton.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-header" style="background: linear-gradient(135deg, #8e44ad 0%, #6c3483 100%);">
+                        <div class="problem-icon">🏔️</div>
+                        <h3>Toprak Kirliliği ve Çöp Depolama</h3>
+                    </div>
+                    <div class="problem-body">
+                        <p>Çöplüklere gönderilen tekstil atıkları, toprağa toksik kimyasallar sızdırır ve yüzlerce yıl boyunca doğada kalır.</p>
+                        <div class="problem-stat">
+                            <strong>Etki:</strong> Sentetik kumaşların doğada tamamen parçalanması 200 yıldan fazla sürer. Her yıl 11 milyon ton tekstil çöplüklere gider.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-header" style="background: linear-gradient(135deg, #16a085 0%, #138d75 100%);">
+                        <div class="problem-icon">🐠</div>
+                        <h3>Mikroplastik Kirliliği</h3>
+                    </div>
+                    <div class="problem-body">
+                        <p>Sentetik tekstiller yıkandığında okyanuslarımıza mikroplastik salınır. Bu mikroplastikler deniz yaşamını tehdit eder.</p>
+                        <div class="problem-stat">
+                            <strong>Etki:</strong> Her yıl 500.000 ton mikroplastik okyanusa karışır - bu 50 milyar plastik şişeye eşdeğer miktardır.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-header" style="background: linear-gradient(135deg, #c0392b 0%, #a93226 100%);">
+                        <div class="problem-icon">🌿</div>
+                        <h3>Biyoçeşitlilik Kaybı</h3>
+                    </div>
+                    <div class="problem-body">
+                        <p>Pamuk tarımı için kullanılan pestisitler ve habitat tahribatı, ekosistem dengesini bozar ve canlı türlerini tehdit eder.</p>
+                        <div class="problem-stat">
+                            <strong>Etki:</strong> Pamuk üretimi, dünya pestisit kullanımının %16'sını oluşturur. Bu durum binlerce bitki ve hayvan türünü etkiler.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-header" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">
+                        <div class="problem-icon">⚡</div>
+                        <h3>Enerji Tüketimi</h3>
+                    </div>
+                    <div class="problem-body">
+                        <p>Tekstil üretimi, yoğun enerji gerektiren süreçler içerir. Bu enerji çoğunlukla fosil yakıtlardan elde edilir.</p>
+                        <div class="problem-stat">
+                            <strong>Etki:</strong> Küresel tekstil endüstrisi yılda 1.715 milyon ton CO2 emisyonuna neden olur - küresel emisyonların %2'si.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="cozumler">
+            <h2 class="section-title">Sürdürülebilir Çözümler</h2>
+            <p class="section-subtitle">Tekstil atıklarını azaltmak ve çevreyi korumak için yapabileceklerimiz</p>
+
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <span class="solution-icon">♻️</span>
+                    <h3>Tekstil Geri Dönüşümü</h3>
+                    <p>Eski kıyafetlerinizi atmak yerine geri dönüşüm kutularına bırakın. Geri dönüştürülen tekstiller yeni ürünlere dönüşebilir.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Çöp sahalarını rahatlatır</li>
+                            <li>Ham madde tüketimini azaltır</li>
+                            <li>İş imkanları yaratır</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">🛍️</span>
+                    <h3>İkinci El Alışveriş</h3>
+                    <p>Vintage mağazalar ve online platformlardan ikinci el kıyafet alarak hem tasarruf edin hem de atık üretimini azaltın.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>%70'e varan tasarruf</li>
+                            <li>Benzersiz parçalar bulma</li>
+                            <li>Yeni üretim ihtiyacını azaltır</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">🧵</span>
+                    <h3>Tamir ve Yenileme</h3>
+                    <p>Yırtılan veya eskiyen kıyafetlerinizi tamir ettirin veya yaratıcı fikirlerle yeni tasarımlara dönüştürün.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Kıyafetlerin ömrünü uzatır</li>
+                            <li>Kişisel tarz yaratır</li>
+                            <li>Para tasarrufu sağlar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">🌱</span>
+                    <h3>Sürdürülebilir Markalar</h3>
+                    <p>Organik, etik ve çevre dostu üretim yapan markalardan alışveriş yaparak sürdürülebilir moda endüstrisini destekleyin.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Daha yüksek kalite ürünler</li>
+                            <li>Çevreye daha az zarar</li>
+                            <li>Etik çalışma koşulları</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">👗</span>
+                    <h3>Kapsül Gardırop</h3>
+                    <p>Daha az ama daha çok yönlü parçalardan oluşan bir gardırop oluşturun. Kalite, nicelikten önemlidir.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Daha az karar stresi</li>
+                            <li>Daha organize dolap</li>
+                            <li>Uzun vadeli tasarruf</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">🎁</span>
+                    <h3>Bağış ve Paylaşım</h3>
+                    <p>Kullanmadığınız kıyafetleri ihtiyaç sahiplerine, yardım kuruluşlarına veya tekstil geri dönüşüm merkezlerine bağışlayın.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Sosyal fayda yaratır</li>
+                            <li>Atık miktarını azaltır</li>
+                            <li>Topluma katkı sağlar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">📚</span>
+                    <h3>Farkındalık ve Eğitim</h3>
+                    <p>Tekstil atıklarının etkilerini öğrenin ve çevrenizle paylaşın. Bilinçli tüketici olarak örnek olun.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Toplumsal değişim yaratır</li>
+                            <li>Gelecek nesilleri eğitir</li>
+                            <li>Sürdürülebilir kültür oluşturur</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">🔄</span>
+                    <h3>Kiralama Hizmetleri</h3>
+                    <p>Özel günler için kıyafet kiralama servislerini tercih edin. Bir kez giyip atmak yerine paylaşım ekonomisine katılın.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Maliyet düşürür</li>
+                            <li>Dolap alanı kazandırır</li>
+                            <li>Çeşitlilik sunar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <span class="solution-icon">🧪</span>
+                    <h3>Doğal Kumaşlar</h3>
+                    <p>Organik pamuk, keten, yün ve bambu gibi doğal ve biyolojik olarak parçalanabilen kumaşları tercih edin.</p>
+                    <div class="solution-benefits">
+                        <ul>
+                            <li>Daha az kimyasal kullanımı</li>
+                            <li>Biyolojik olarak parçalanır</li>
+                            <li>Daha sağlıklı cilt</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="bio-section" id="hakkimda">
+        <div class="bio-content">
+            <div class="bio-image">
+                <div class="bio-avatar">👨‍💻</div>
+            </div>
+            <div class="bio-text">
+                <h2>Proje Geliştiricisi</h2>
+                <p>Merhaba ben <strong>İsa Eren Cessur</strong>, 8 Ekim 2011 tarihinde Kayseri'de doğdum. Şu anda <strong>Tekden Koleji'nde lise öğrenimime</strong> devam ediyorum. Küçük yaşlardan itibaren teknolojiye, bilgisayarlara ve yenilikçi fikirlere ilgi duydum. Zamanla bu ilgim, yazılım geliştirme ve dijital projelere yönelmemi sağladı.</p>
+                
+                <p>Öğrenmeyi, araştırmayı ve üretmeyi seven biriyim. Yeni şeyler keşfetmek, özellikle yazılım ve yapay zeka alanlarında kendimi geliştirmek en büyük hedeflerimden biri. Kod yazmayı sadece bir teknik beceri olarak değil, aynı zamanda <strong>yaratıcılığın bir dili</strong> olarak görüyorum. Bu yüzden geliştirdiğim her projede hem teknik hem de estetik yönü önemserim.</p>
+                
+                <p>Günümüzde hem okul projelerinde hem de kişisel çalışmalarımda, teknolojiyi insan yaşamını kolaylaştıracak bir araç olarak kullanmayı amaçlıyorum. Eğitim hayatım boyunca <strong>disiplinli çalışma, takım ruhu ve problem çözme becerilerimi</strong> geliştirmeye özen gösterdim.</p>
+                
+                <p>Gelecekte yapay zekayı, veri analitiğini ve akıllı sistemleri bir araya getirerek insanların yaşam kalitesini artıran projeler üretmeyi hedefliyorum. Uzun vadede ise kendi girişimimi kurmak ve teknolojiyle topluma fayda sağlayacak yenilikler geliştirmek istiyorum.</p>
+            </div>
+        </div>
+        
+        <div class="bio-highlights">
+            <div class="bio-highlight">
+                <h4>🎓 Eğitim</h4>
+                <p>Tekden Koleji Lise Öğrencisi</p>
+            </div>
+            <div class="bio-highlight">
+                <h4>💻 İlgi Alanları</h4>
+                <p>Yazılım, Yapay Zeka, Web Tasarımı</p>
+            </div>
+            <div class="bio-highlight">
+                <h4>🌍 Vizyon</h4>
+                <p>Teknoloji ile topluma katkı</p>
+            </div>
+            <div class="bio-highlight">
+                <h4>🚀 Hedef</h4>
+                <p>Kendi teknoloji girişimini kurmak</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="cta-section" id="iletisim">
+            <h2>Harekete Geçme Zamanı!</h2>
+            <p>Tekstil atıklarını azaltmak için bugün adım atın. Birlikte daha sürdürülebilir bir gelecek inşa edelim.</p>
+            <div class="cta-buttons">
+                <button class="btn" onclick="alert('Geri dönüşüm için en yakın tekstil toplama noktalarını bulmak için belediyenizle iletişime geçebilirsiniz.')">Geri Dönüşüm Noktaları</button>
+                <button class="btn btn-secondary" onclick="alert('Bizi desteklediğiniz için teşekkürler! Daha fazla bilgi için info@tekstilgeridönüşüm.com adresine mail atabilirsiniz.')">Bize Katılın</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function calculateImpact() {
+            const clothesCount = document.getElementById('clothes-count').value;
+            const resultDiv = document.getElementById('calculator-result');
+            
+            if (clothesCount > 0) {
+                const waterUsage = (clothesCount * 2700).toLocaleString();
+                const carbonEmission = (clothesCount * 23).toLocaleString();
+                const wasteGenerated = (clothesCount * 0.4).toFixed(1);
+                
+                document.getElementById('water-impact').textContent = `💧 ${waterUsage} litre su tüketimi`;
+                document.getElementById('carbon-impact').textContent = `☁️ ${carbonEmission} kg karbon emisyonu`;
+                document.getElementById('waste-impact').textContent = `🗑️ ${wasteGenerated} kg potansiyel atık`;
+                
+                resultDiv.style.display = 'block';
+            } else {
+                resultDiv.style.display = 'none';
+            }
+        }
+        
+        calculateImpact();
+    </script>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Hakkımızda</h4>
+                <p>Tekstil atıklarının çevreye verdiği zararları azaltmak ve sürdürülebilir bir gelecek inşa etmek için çalışıyoruz.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Hızlı Bağlantılar</h4>
+                <p>Anasayfa</p>
+                <p>Zararlar</p>
+                <p>Çözümler</p>
+                <p>İletişim</p>
+            </div>
+            <div class="footer-section">
+                <h4>İletişim</h4>
+                <p>Email: info@tekstilgeridönüşüm.com</p>
+                <p>Kayseri, Türkiye</p>
+            </div>
+            <div class="footer-section">
+                <h4>Sosyal Medya</h4>
+                <p>🌐 Web: tekstilgeridönüşüm.com</p>
+                <p>📱 Instagram: @tekstilgeridönüşüm</p>
+                <p>🐦 Twitter: @tekstilgd</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Tekstil Geri Dönüşüm. Tüm hakları saklıdır. | Geliştirici: İsa Eren Cessur</p>
+        </div>
+    </footer>
+</body>
+</html>
